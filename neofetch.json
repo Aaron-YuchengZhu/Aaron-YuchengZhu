@@ -5,6 +5,7 @@
   "valueColor": "#116329, #7ee787",
   "sections": [
     {
+      "title": "{{username}}@github",
       "fields": [
         { "key": "Name", "value": "YUCHENG ZHU (Aaron)" },
         { "key": "Location", "value": "Sydney, Australia" },
@@ -16,12 +17,12 @@
     }
   ],
   "stats": {
-    "title": "GitHub Stats",
-    "enabled": true,
+    "title": "- GitHub Stats",
     "rows": [
-      [{ "left": { "key": "Repos", "value": "{{repos}}" }, "right": { "key": "Stars", "value": "{{stars}}" } }],
-      [{ "left": { "key": "Followers", "value": "{{followers}}" }, "right": { "key": "Following", "value": "{{following}}" } }],
-      [{ "left": { "key": "Commits", "value": "{{commits}}" }, "right": { "key": "PRs", "value": "{{prs}}" } }]
+      { "left": { "key": "Repos", "value": "{{repos}}" }, "right": { "key": "Stars", "value": "{{stars}}" } },
+      { "left": { "key": "Followers", "value": "{{followers}}" }, "right": { "key": "Following", "value": "{{following}}" } },
+      { "left": { "key": "Commits", "value": "{{commits}}" }, "right": { "key": "PRs", "value": "{{prs}}" } },
+      "loc"
     ]
   }
 }
