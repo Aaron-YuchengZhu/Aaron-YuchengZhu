@@ -6,27 +6,16 @@
   </a>
 </p>
 
-<!-- ─────────── 左人像 + 右 neofetch 信息卡 ─────────── -->
+<!-- ─────────── neofetch 卡（jeantimex 同款 API） ─────────── -->
 
 <p align="center">
-<table border="0">
-  <tr>
-    <td width="55%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="avatar-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="avatar-light.svg" />
-        <img src="avatar-dark.svg" width="380" alt="Aaron ASCII portrait" />
-      </picture>
-    </td>
-    <td width="45%" align="left">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="info-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="info-light.svg" />
-        <img src="info-dark.svg" width="340" alt="profile info" />
-      </picture>
-    </td>
-  </tr>
-</table>
+  <a href="https://github.com/jeantimex/neofetch-profile">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://neofetch-profile.vercel.app/api?username=Aaron-YuchengZhu&amp;theme=github-dark&amp;config=https%3A%2F%2Fraw.githubusercontent.com%2FAaron-YuchengZhu%2FAaron-YuchengZhu%2Fmain%2Fneofetch-v4.json&amp;v=4" />
+      <source media="(prefers-color-scheme: light)" srcset="https://neofetch-profile.vercel.app/api?username=Aaron-YuchengZhu&amp;theme=github-light&amp;config=https%3A%2F%2Fraw.githubusercontent.com%2FAaron-YuchengZhu%2FAaron-YuchengZhu%2Fmain%2Fneofetch-v4.json&amp;v=4" />
+      <img src="https://neofetch-profile.vercel.app/api?username=Aaron-YuchengZhu&amp;theme=github-dark&amp;config=https%3A%2F%2Fraw.githubusercontent.com%2FAaron-YuchengZhu%2FAaron-YuchengZhu%2Fmain%2Fneofetch-v4.json&amp;v=4" width="760" alt="neofetch profile card" />
+    </picture>
+  </a>
 </p>
 
 <!-- ─────────── 技术栈 ─────────── -->
