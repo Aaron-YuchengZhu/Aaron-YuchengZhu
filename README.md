@@ -2,26 +2,32 @@
 
 <p align="center">
   <a href="https://github.com/Aaron-YuchengZhu">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Aaron+(YUCHENG+ZHU)%F0%9F%91%8B;ML+%26+Computer+Vision+@+UNSW;Building+things+that+read+the+real+world" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Aaron+(YUCHENG+ZHU)%F0%9F%91%8B;Machine+Learning+%2B+Computer+Vision;Building+things+that+read+the+real+world" alt="Typing SVG" />
   </a>
+</p>
+
+<!-- ─────────── ASCII 头像 ─────────── -->
+
+<p align="center">
+  <img src="avatar.svg" width="400" alt="Aaron ASCII portrait" />
 </p>
 
 <!-- ─────────── 终端风个人信息卡 ─────────── -->
 
 ```bash
-aaron@unsw:~$ cat about.txt
+aaron@dev:~$ cat about.txt
 ─────────────────────────────────────────────
 .Name ............ YUCHENG ZHU (Aaron)
 .Location ........ Sydney, Australia 🇦🇺
-.University ...... UNSW — Computer Science
-.Timezone ........ UTC+11
+.Role ............ Software / ML Engineer
 .Languages ....... Python, JavaScript, SQL
 .Interests ....... Machine Learning · Computer
                    Vision · OCR · Web Tools
-.Currently ....... COMP9444 Neural Networks
+.Currently ....... Building things that read
+                   the real world
 .Contact ......... ↓ Find me below
 ─────────────────────────────────────────────
-aaron@unsw:~$ █
+aaron@dev:~$ █
 ```
 
 <!-- ─────────── 技术栈 ─────────── -->
@@ -54,7 +60,6 @@ aaron@unsw:~$ █
 | Project | What it does | Stack |
 |---------|-------------|-------|
 | 🔍 **[OCR-HC](https://github.com/Aaron-YuchengZhu/OCR-HC)** | Handwritten coating/production sheet recognition → structured Excel + QC checklist, 60/60 golden regression | Python |
-| 👗 **[fashion-classifier](https://github.com/Aaron-YuchengZhu/fashion-classifier)** | COMP9444 group project — neural network fashion image classifier | Jupyter · PyTorch |
 | 🌐 **[WebRecon](https://github.com/Aaron-YuchengZhu/WebRecon)** | Web reconnaissance tooling | JavaScript |
 | 📋 **[order-audit](https://github.com/Aaron-YuchengZhu/order-audit)** | Order auditing automation | Python |
 
