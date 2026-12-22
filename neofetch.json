@@ -1,0 +1,27 @@
+{
+  "coloredImage": true,
+  "removeBackground": true,
+  "keyColor": "#cf222e, #ff7b72",
+  "valueColor": "#116329, #7ee787",
+  "sections": [
+    {
+      "fields": [
+        { "key": "Name", "value": "YUCHENG ZHU (Aaron)" },
+        { "key": "Location", "value": "Sydney, Australia" },
+        { "key": "Role", "value": "Software / ML Engineer" },
+        { "key": "Languages", "value": "{{languages}}" },
+        { "key": "Interests", "value": "ML · CV · OCR · Web Tools" },
+        { "key": "Currently", "value": "Building things that read the real world" }
+      ]
+    }
+  ],
+  "stats": {
+    "title": "GitHub Stats",
+    "enabled": true,
+    "rows": [
+      [{ "left": { "key": "Repos", "value": "{{repos}}" }, "right": { "key": "Stars", "value": "{{stars}}" } }],
+      [{ "left": { "key": "Followers", "value": "{{followers}}" }, "right": { "key": "Following", "value": "{{following}}" } }],
+      [{ "left": { "key": "Commits", "value": "{{commits}}" }, "right": { "key": "PRs", "value": "{{prs}}" } }]
+    ]
+  }
+}
