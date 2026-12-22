@@ -51,12 +51,12 @@
       },
       {
         "left": {
-          "key": "Following",
-          "value": "{{following}}"
-        },
-        "right": {
           "key": "Followers",
           "value": "{{followers}}"
+        },
+        "right": {
+          "key": "Following",
+          "value": "{{following}}"
         }
       },
       {
@@ -65,17 +65,7 @@
           "value": "{{commits}}"
         },
         "right": {
-          "key": "Forks",
-          "value": "{{forks}}"
-        }
-      },
-      {
-        "left": {
-          "key": "Issues",
-          "value": "{{issues}}"
-        },
-        "right": {
-          "key": "Pull Requests",
+          "key": "PRs",
           "value": "{{prs}}"
         }
       },
