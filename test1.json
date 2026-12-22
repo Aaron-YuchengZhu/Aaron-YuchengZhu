@@ -11,68 +11,27 @@
       "fields": [
         {
           "key": "Name",
-          "value": "{{name}}"
+          "value": "YUCHENG ZHU (Aaron)"
         },
         {
           "key": "Location",
-          "value": "{{location}}"
+          "value": "Sydney, Australia"
         },
         {
-          "key": "Created",
-          "value": "{{created}}"
+          "key": "Role",
+          "value": "Software / ML Engineer"
         },
-        {
-          "key": "Uptime",
-          "value": "{{uptime}}"
-        },
-        {
-          "key": "Company",
-          "value": "{{company}}"
-        }
-      ]
-    },
-    {
-      "fields": [
         {
           "key": "Languages",
           "value": "{{languages}}"
         },
         {
-          "key": "IDE",
-          "value": "Cursor, VSCode, Neovim"
-        }
-      ]
-    },
-    {
-      "fields": [
-        {
-          "key": "Hobbies.Software",
-          "value": "WebGL, WebGPU, AI/ML"
+          "key": "Interests",
+          "value": "ML · CV · OCR · Web Tools"
         },
         {
-          "key": "Hobbies.Hardware",
-          "value": "Mechanical Keyboards"
-        }
-      ]
-    },
-    {
-      "title": "- Contact",
-      "fields": [
-        {
-          "key": "Email",
-          "value": "jean.timex@gmail.com"
-        },
-        {
-          "key": "Website",
-          "value": "https://github.com/jeantimex"
-        },
-        {
-          "key": "Twitter",
-          "value": "{{twitter}}"
-        },
-        {
-          "key": "LeetCode",
-          "value": "https://leetcode.com/u/jeantimex/"
+          "key": "Currently",
+          "value": "Building things that read the real world"
         }
       ]
     }
