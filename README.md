@@ -6,29 +6,28 @@
   </a>
 </p>
 
-<!-- ─────────── ASCII 头像 ─────────── -->
+<!-- ─────────── 左人像 + 右 neofetch 信息卡 ─────────── -->
 
 <p align="center">
-  <img src="avatar.svg" width="400" alt="Aaron ASCII portrait" />
+<table border="0">
+  <tr>
+    <td width="55%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="avatar-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="avatar-light.svg" />
+        <img src="avatar-dark.svg" width="380" alt="Aaron ASCII portrait" />
+      </picture>
+    </td>
+    <td width="45%" align="left">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="info-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="info-light.svg" />
+        <img src="info-dark.svg" width="340" alt="profile info" />
+      </picture>
+    </td>
+  </tr>
+</table>
 </p>
-
-<!-- ─────────── 终端风个人信息卡 ─────────── -->
-
-```bash
-aaron@dev:~$ cat about.txt
-─────────────────────────────────────────────
-.Name ............ YUCHENG ZHU (Aaron)
-.Location ........ Sydney, Australia 🇦🇺
-.Role ............ Software / ML Engineer
-.Languages ....... Python, JavaScript, SQL
-.Interests ....... Machine Learning · Computer
-                   Vision · OCR · Web Tools
-.Currently ....... Building things that read
-                   the real world
-.Contact ......... ↓ Find me below
-─────────────────────────────────────────────
-aaron@dev:~$ █
-```
 
 <!-- ─────────── 技术栈 ─────────── -->
 
